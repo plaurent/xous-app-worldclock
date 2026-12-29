@@ -5,6 +5,8 @@ World Clock — a multi-timezone clock — as a standalone Xous app repository.
 Consumed by [`xous-distro-pakl`](../xous-distro-pakl), which vendors it into a
 xous-core checkout as `apps/worldclock/`.
 
+![World Clock running on a Precursor: Los Angeles, New York, London, Singapore and Tokyo, each with an analogue dial, local time, offset and sunrise/sunset](./assets/worldclock.png)
+
 ## Building
 
 ```sh
